@@ -1,2 +1,2 @@
-# sinanju-batch-gitbrowser
-Remo's Git Browser for Kodi Addons
+# sinanju-addon
+Remo's Kodi Addons
