@@ -1,0 +1,79 @@
+This tip is for the end of a TV episode: Skip to Teaser/Coda (Playback > Episodes, with Skip Outro) and how that works with Autoplay Next Episode or Autoscrape Next Episode. Skip to Credits Stinger is the movie version (Playback > Movies).
+
+Only one of Autoplay Next Episode and Autoscrape Next Episode can be on at a time.
+
+Skip Outro skips the credits roll. While the next-episode alert is Window or Notification, or Autoscrape is on without Auto, Skip Outro is forced Off and the row is greyed out; your Off, Auto, or Prompt choice is remembered for when that changes. Saying No to a teaser does not turn Skip Outro back on. After a No, Skip Outro can still run only if Next Episode Alert Method is Auto, Autoscrape Auto is on, or neither Autoplay nor Autoscrape next episode is on.
+
+HOW TO READ THE SECTIONS BELOW
+
+Each section is one way Red Light handles the next episode. Under it there are three cases:
+
+[B]Teaser off, or no time[/B] — Skip to Teaser/Coda is Off, or Red Light could not find a teaser time for that file.
+
+[B]Jump happens[/B] — Skip to Teaser/Coda is Auto, or it is Prompt and you chose Yes (one Yes can cover several previews in order).
+
+[B]You said No[/B] — Prompt and you declined or let the question time out.
+
+When Autoplay or Autoscrape uses Auto, the next episode or source list usually opens in the last few seconds of the current episode unless noted below.
+
+[B]NEXT EPISODE ALERT: WINDOW (DIALOG)[/B]
+
+Teaser off, or no time. The Next Episode dialog appears when the scrape is ready. [B]Play[/B] starts the next episode from the dialog. [B]Cancel[/B] stops the binge. [B]Close[/B] or [B]Back[/B] waits until this episode is finished.
+
+Jump happens. Red Light asks about the teaser first if needed, jumps to it, then opens the dialog so it is not in the way. [B]Play[/B] does not interrupt the teaser — the next episode starts in the last few seconds instead. [B]Cancel[/B] still stops the binge.
+
+You said No. No jump. The dialog appears as usual, and [B]Play[/B] starts the next episode. Skip Outro stays forced Off.
+
+[B]NEXT EPISODE ALERT: NOTIFICATION (TOAST)[/B]
+
+Teaser off, or no time. A [B]Next Up[/B] toast appears. The next episode starts in the last few seconds.
+
+Jump happens. Any teaser question comes first. The toast appears after that so it does not cover the question. The teaser or coda plays, then the next episode starts in the last few seconds.
+
+You said No. The toast still appears (after the question if Prompt). The credits roll, then the next episode starts in the last few seconds.
+
+[B]NEXT EPISODE ALERT: AUTO (NO DIALOG, NO TOAST)[/B]
+
+Teaser off, or no time. Nothing pops up on screen. The next episode starts in the last few seconds. Skip Outro can skip the credits if it is on and not forced Off.
+
+Jump happens. Nothing pops up. The teaser or coda plays, then the next episode starts in the last few seconds. Skip Outro does not skip past the teaser.
+
+You said No. Nothing pops up. Skip Outro can skip the credits if it is available. The next episode starts in the last few seconds.
+
+[B]AUTOSCRAPE NEXT EPISODE (WITH NOTIFICATION)[/B]
+
+Teaser off, or no time. [B]Next Episode Ready[/B] appears when results are in and you reach the alert timing. Source select opens when this episode ends, or if you stop after that notice.
+
+Jump happens. The teaser question comes first when Prompt is on. The Ready notice appears after that. The scene plays; source select opens at the end. If you stop during the scene after Ready, you still get source select.
+
+You said No. Ready appears as above. The credits play; source select opens at the end.
+
+[B]AUTOSCRAPE NEXT EPISODE: AUTO SWITCH ON[/B]
+
+Teaser off, or no time. No Ready toast. Source select opens in the last few seconds. Skip Outro can skip the credits if it is on and not forced Off.
+
+Jump happens. No toast. The teaser plays; Red Light does not stop the episode while the teaser question is on screen. Source select opens in the last few seconds.
+
+You said No. No toast. Skip Outro can skip the credits if available. Source select opens in the last few seconds.
+
+[B]NEITHER AUTOPLAY NOR AUTOSCRAPE NEXT EPISODE[/B]
+
+Teaser off, or no time. Only your skip settings apply. Skip Outro can skip the credits if it is on.
+
+Jump happens. You get the jump; Skip Outro will not also skip to the end of the file.
+
+You said No. Skip Outro can run if it is on and not forced Off.
+
+OTHER CASES
+
+[B]Play # Episodes[/B] (from Playback Options): no Next Episode dialog and no Next Up toast for that run. A teaser jump still works. The chain continues in the last few seconds of each episode.
+
+[B]Still Watching[/B] and [B]Confirm Before Autoscrape[/B] happen earlier in the episode, before this credits / teaser block.
+
+[B]No Seek[/B] streams (some EasyNews setups): none of the skip features run, including teaser and stinger jumps.
+
+A very short teaser that only exists inside the last few seconds may be cut off when Auto handoff runs.
+
+[B]MOVIES[/B]
+
+There is no next-episode dialog or Ready toast. Skip to Credits Stinger jumps when Red Light has a post-credits time. The Credits Stinger [B]alert[/B] is separate — it only tells you During or After credits may exist, and it appears earlier in the film.

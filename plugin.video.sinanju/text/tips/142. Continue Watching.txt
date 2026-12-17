@@ -1,0 +1,17 @@
+Continue Watching merges paused movies and one card per show, sorted by last played. That card is the newest paused episode, or the next episode if the show was played more recently than the pause (pause S1E1, finish S1E2 → S1E3). Coming back mid-episode keeps the pause.
+
+It is on the [B]TV Shows[/B] menu. An otherwise-default menu picks the row up on its own. A menu you already edited will not — context [B]Browse Missing items[/B] to add the row (or Restore Menu). The same list is the home widget path:
+
+[B]plugin://plugin.video.redlight/?mode=build_continue_watching[/B]
+
+Leave the widget on the addon's order. If the skin sorts by last played, next-ups sink to the bottom — they have no LastPlayed because that episode has not been played. LastPlayed on In Progress is a real play only.
+
+Unaired next-ups and never-started shows (Next Episodes' include-unwatched options) are left out. Nothing to continue there.
+
+[B]Anime[/B]
+There is no Anime Continue Watching row. Anime uses this same list. [B]Include Anime in TV Show Watched Progress[/B] (Settings > Content > General, default off) is what lets paused anime episodes and anime next-ups in. Off keeps those on the Anime In Progress / Next Episodes menus only. Paused movies are always included.
+
+[B]Sort Recently Aired to Top[/B]
+Under Settings > Episode Lists & Calendars > Continue Watching (default off). Separate from the Next Episodes setting. On pins already-aired next-ups at the top, above paused movies and episodes. [B]Days[/B] is how long after the air date they stay pinned (0 = today only). Unaired episodes are not in this list; paused movies and episodes are not pinned. Off leaves last played order.
+
+Same list for every Watched Status Provider. Widgets Item Limit applies when pagination is on for widgets.

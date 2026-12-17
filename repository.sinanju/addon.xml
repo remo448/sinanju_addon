@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="repository.sinanju" name="Sinanju Repository" version="0.0.1" provider-name="Sinanju">
+	<extension point="xbmc.addon.repository" name="Sinanju Repository">
+		<dir>
+			<info compressed="false">https://raw.githubusercontent.com/remo448/sinanju_addon/main/addons.xml</info>
+			<checksum>https://raw.githubusercontent.com/remo448/sinanju_addon/main/addons.xml.md5</checksum>
+			<datadir zip="true">https://raw.githubusercontent.com/remo448/sinanju_addon/main/zips/</datadir>
+		</dir>
+	</extension>
+	<extension point="xbmc.addon.metadata">
+		<summary lang="en">Sinanju Repository</summary>
+		<description lang="en">Repository for Sinanju addon and dependencies</description>
+		<platform>all</platform>
+		<language>en</language>
+		<license>GNU GENERAL PUBLIC LICENSE Version 3</license>
+		<assets>
+			<icon>icon.png</icon>
+			<fanart>fanart.jpg</fanart>
+		</assets>
+	</extension>
+</addon>

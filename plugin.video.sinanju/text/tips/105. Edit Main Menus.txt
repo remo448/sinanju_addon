@@ -1,0 +1,15 @@
+
+Pressing the Context Menu on Root, Movies, TV Shows or Anime menu items lets you change the menu: remove a row, move it, or add lists from other menus.
+
+[B]Browse Missing items[/B]
+The picker for normal catalog rows that are not on this menu: items you took off, and rows added in an update (for example Continue Watching). Add one (choose position) or just open it. Restore Menu is not required.
+
+[B]Add Optional Menu Items[/B]
+TV Shows and Anime only. Optional extras that are never on those default menus:
+- TV Shows: [B]Next Episodes (Recently Watched)[/B], [B]Next Episodes (Airdate)[/B]
+- Anime: [B]Anime Next Episodes (Recently Watched)[/B], [B]Anime Next Episodes (Airdate)[/B]
+Asks yes/no for each extra you have never added. Same membership as Next Episodes. Settings Sort Type still only applies to the original Next Episodes row. Both lists can be widgeted at once. After you add then remove an extra, Browse Missing items can put it back. Restore Menu returns the stock list; run Add Optional Menu Items again to add the extras.
+
+A brand-new catalog row may appear in both until you add it. A row already on the menu is not offered.
+
+Also try Shortcut Folders. See the Shortcut Folders tip.
